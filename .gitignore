@@ -1,0 +1,10 @@
+# Python & virtualenv
+venv/
+__pycache__/
+*.pyc
+.cache_official_art/
+
+# OS & IDE
+.DS_Store
+.idea/
+.vscode/

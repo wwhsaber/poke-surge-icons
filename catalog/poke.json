@@ -1,0 +1,506 @@
+{
+  "total": 50,
+  "style": "poke",
+  "items": [
+    {
+      "rank": 1,
+      "id": "greninja",
+      "name": "甲贺忍蛙",
+      "dex": 658,
+      "file": "甲贺忍蛙.png",
+      "path": "icons/poke/甲贺忍蛙.png",
+      "raw_url": "https://raw.githubusercontent.com/your-github-username/poke-surge-icons/main/icons/poke/%E7%94%B2%E8%B4%BA%E5%BF%8D%E8%9B%99.png",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/your-github-username/poke-surge-icons@main/icons/poke/%E7%94%B2%E8%B4%BA%E5%BF%8D%E8%9B%99.png"
+    },
+    {
+      "rank": 2,
+      "id": "lucario",
+      "name": "路卡利欧",
+      "dex": 448,
+      "file": "路卡利欧.png",
+      "path": "icons/poke/路卡利欧.png",
+      "raw_url": "https://raw.githubusercontent.com/your-github-username/poke-surge-icons/main/icons/poke/%E8%B7%AF%E5%8D%A1%E5%88%A9%E6%AC%A7.png",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/your-github-username/poke-surge-icons@main/icons/poke/%E8%B7%AF%E5%8D%A1%E5%88%A9%E6%AC%A7.png"
+    },
+    {
+      "rank": 3,
+      "id": "mimikyu",
+      "name": "谜拟丘",
+      "dex": 778,
+      "file": "谜拟丘.png",
+      "path": "icons/poke/谜拟丘.png",
+      "raw_url": "https://raw.githubusercontent.com/your-github-username/poke-surge-icons/main/icons/poke/%E8%B0%9C%E6%8B%9F%E4%B8%98.png",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/your-github-username/poke-surge-icons@main/icons/poke/%E8%B0%9C%E6%8B%9F%E4%B8%98.png"
+    },
+    {
+      "rank": 4,
+      "id": "charizard",
+      "name": "喷火龙",
+      "dex": 6,
+      "file": "喷火龙.png",
+      "path": "icons/poke/喷火龙.png",
+      "raw_url": "https://raw.githubusercontent.com/your-github-username/poke-surge-icons/main/icons/poke/%E5%96%B7%E7%81%AB%E9%BE%99.png",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/your-github-username/poke-surge-icons@main/icons/poke/%E5%96%B7%E7%81%AB%E9%BE%99.png"
+    },
+    {
+      "rank": 5,
+      "id": "umbreon",
+      "name": "月亮伊布",
+      "dex": 197,
+      "file": "月亮伊布.png",
+      "path": "icons/poke/月亮伊布.png",
+      "raw_url": "https://raw.githubusercontent.com/your-github-username/poke-surge-icons/main/icons/poke/%E6%9C%88%E4%BA%AE%E4%BC%8A%E5%B8%83.png",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/your-github-username/poke-surge-icons@main/icons/poke/%E6%9C%88%E4%BA%AE%E4%BC%8A%E5%B8%83.png"
+    },
+    {
+      "rank": 6,
+      "id": "sylveon",
+      "name": "仙子伊布",
+      "dex": 700,
+      "file": "仙子伊布.png",
+      "path": "icons/poke/仙子伊布.png",
+      "raw_url": "https://raw.githubusercontent.com/your-github-username/poke-surge-icons/main/icons/poke/%E4%BB%99%E5%AD%90%E4%BC%8A%E5%B8%83.png",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/your-github-username/poke-surge-icons@main/icons/poke/%E4%BB%99%E5%AD%90%E4%BC%8A%E5%B8%83.png"
+    },
+    {
+      "rank": 7,
+      "id": "garchomp",
+      "name": "烈咬陆鲨",
+      "dex": 445,
+      "file": "烈咬陆鲨.png",
+      "path": "icons/poke/烈咬陆鲨.png",
+      "raw_url": "https://raw.githubusercontent.com/your-github-username/poke-surge-icons/main/icons/poke/%E7%83%88%E5%92%AC%E9%99%86%E9%B2%A8.png",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/your-github-username/poke-surge-icons@main/icons/poke/%E7%83%88%E5%92%AC%E9%99%86%E9%B2%A8.png"
+    },
+    {
+      "rank": 8,
+      "id": "rayquaza",
+      "name": "烈空坐",
+      "dex": 384,
+      "file": "烈空坐.png",
+      "path": "icons/poke/烈空坐.png",
+      "raw_url": "https://raw.githubusercontent.com/your-github-username/poke-surge-icons/main/icons/poke/%E7%83%88%E7%A9%BA%E5%9D%90.png",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/your-github-username/poke-surge-icons@main/icons/poke/%E7%83%88%E7%A9%BA%E5%9D%90.png"
+    },
+    {
+      "rank": 9,
+      "id": "gardevoir",
+      "name": "沙奈朵",
+      "dex": 282,
+      "file": "沙奈朵.png",
+      "path": "icons/poke/沙奈朵.png",
+      "raw_url": "https://raw.githubusercontent.com/your-github-username/poke-surge-icons/main/icons/poke/%E6%B2%99%E5%A5%88%E6%9C%B5.png",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/your-github-username/poke-surge-icons@main/icons/poke/%E6%B2%99%E5%A5%88%E6%9C%B5.png"
+    },
+    {
+      "rank": 10,
+      "id": "gengar",
+      "name": "耿鬼",
+      "dex": 94,
+      "file": "耿鬼.png",
+      "path": "icons/poke/耿鬼.png",
+      "raw_url": "https://raw.githubusercontent.com/your-github-username/poke-surge-icons/main/icons/poke/%E8%80%BF%E9%AC%BC.png",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/your-github-username/poke-surge-icons@main/icons/poke/%E8%80%BF%E9%AC%BC.png"
+    },
+    {
+      "rank": 11,
+      "id": "dragapult",
+      "name": "多龙巴鲁托",
+      "dex": 887,
+      "file": "多龙巴鲁托.png",
+      "path": "icons/poke/多龙巴鲁托.png",
+      "raw_url": "https://raw.githubusercontent.com/your-github-username/poke-surge-icons/main/icons/poke/%E5%A4%9A%E9%BE%99%E5%B7%B4%E9%B2%81%E6%89%98.png",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/your-github-username/poke-surge-icons@main/icons/poke/%E5%A4%9A%E9%BE%99%E5%B7%B4%E9%B2%81%E6%89%98.png"
+    },
+    {
+      "rank": 12,
+      "id": "tyranitar",
+      "name": "班基拉斯",
+      "dex": 248,
+      "file": "班基拉斯.png",
+      "path": "icons/poke/班基拉斯.png",
+      "raw_url": "https://raw.githubusercontent.com/your-github-username/poke-surge-icons/main/icons/poke/%E7%8F%AD%E5%9F%BA%E6%8B%89%E6%96%AF.png",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/your-github-username/poke-surge-icons@main/icons/poke/%E7%8F%AD%E5%9F%BA%E6%8B%89%E6%96%AF.png"
+    },
+    {
+      "rank": 13,
+      "id": "bulbasaur",
+      "name": "妙蛙种子",
+      "dex": 1,
+      "file": "妙蛙种子.png",
+      "path": "icons/poke/妙蛙种子.png",
+      "raw_url": "https://raw.githubusercontent.com/your-github-username/poke-surge-icons/main/icons/poke/%E5%A6%99%E8%9B%99%E7%A7%8D%E5%AD%90.png",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/your-github-username/poke-surge-icons@main/icons/poke/%E5%A6%99%E8%9B%99%E7%A7%8D%E5%AD%90.png"
+    },
+    {
+      "rank": 14,
+      "id": "toxtricity",
+      "name": "颤弦蝾螈",
+      "dex": 849,
+      "file": "颤弦蝾螈.png",
+      "path": "icons/poke/颤弦蝾螈.png",
+      "raw_url": "https://raw.githubusercontent.com/your-github-username/poke-surge-icons/main/icons/poke/%E9%A2%A4%E5%BC%A6%E8%9D%BE%E8%9E%88.png",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/your-github-username/poke-surge-icons@main/icons/poke/%E9%A2%A4%E5%BC%A6%E8%9D%BE%E8%9E%88.png"
+    },
+    {
+      "rank": 15,
+      "id": "lugia",
+      "name": "洛奇亚",
+      "dex": 249,
+      "file": "洛奇亚.png",
+      "path": "icons/poke/洛奇亚.png",
+      "raw_url": "https://raw.githubusercontent.com/your-github-username/poke-surge-icons/main/icons/poke/%E6%B4%9B%E5%A5%87%E4%BA%9A.png",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/your-github-username/poke-surge-icons@main/icons/poke/%E6%B4%9B%E5%A5%87%E4%BA%9A.png"
+    },
+    {
+      "rank": 16,
+      "id": "rowlet",
+      "name": "木木枭",
+      "dex": 722,
+      "file": "木木枭.png",
+      "path": "icons/poke/木木枭.png",
+      "raw_url": "https://raw.githubusercontent.com/your-github-username/poke-surge-icons/main/icons/poke/%E6%9C%A8%E6%9C%A8%E6%9E%AD.png",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/your-github-username/poke-surge-icons@main/icons/poke/%E6%9C%A8%E6%9C%A8%E6%9E%AD.png"
+    },
+    {
+      "rank": 17,
+      "id": "aegislash",
+      "name": "坚盾剑怪",
+      "dex": 681,
+      "file": "坚盾剑怪.png",
+      "path": "icons/poke/坚盾剑怪.png",
+      "raw_url": "https://raw.githubusercontent.com/your-github-username/poke-surge-icons/main/icons/poke/%E5%9D%9A%E7%9B%BE%E5%89%91%E6%80%AA.png",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/your-github-username/poke-surge-icons@main/icons/poke/%E5%9D%9A%E7%9B%BE%E5%89%91%E6%80%AA.png"
+    },
+    {
+      "rank": 18,
+      "id": "chandelure",
+      "name": "水晶灯火灵",
+      "dex": 609,
+      "file": "水晶灯火灵.png",
+      "path": "icons/poke/水晶灯火灵.png",
+      "raw_url": "https://raw.githubusercontent.com/your-github-username/poke-surge-icons/main/icons/poke/%E6%B0%B4%E6%99%B6%E7%81%AF%E7%81%AB%E7%81%B5.png",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/your-github-username/poke-surge-icons@main/icons/poke/%E6%B0%B4%E6%99%B6%E7%81%AF%E7%81%AB%E7%81%B5.png"
+    },
+    {
+      "rank": 19,
+      "id": "pikachu",
+      "name": "皮卡丘",
+      "dex": 25,
+      "file": "皮卡丘.png",
+      "path": "icons/poke/皮卡丘.png",
+      "raw_url": "https://raw.githubusercontent.com/your-github-username/poke-surge-icons/main/icons/poke/%E7%9A%AE%E5%8D%A1%E4%B8%98.png",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/your-github-username/poke-surge-icons@main/icons/poke/%E7%9A%AE%E5%8D%A1%E4%B8%98.png"
+    },
+    {
+      "rank": 20,
+      "id": "eevee",
+      "name": "伊布",
+      "dex": 133,
+      "file": "伊布.png",
+      "path": "icons/poke/伊布.png",
+      "raw_url": "https://raw.githubusercontent.com/your-github-username/poke-surge-icons/main/icons/poke/%E4%BC%8A%E5%B8%83.png",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/your-github-username/poke-surge-icons@main/icons/poke/%E4%BC%8A%E5%B8%83.png"
+    },
+    {
+      "rank": 21,
+      "id": "luxray",
+      "name": "伦琴猫",
+      "dex": 405,
+      "file": "伦琴猫.png",
+      "path": "icons/poke/伦琴猫.png",
+      "raw_url": "https://raw.githubusercontent.com/your-github-username/poke-surge-icons/main/icons/poke/%E4%BC%A6%E7%90%B4%E7%8C%AB.png",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/your-github-username/poke-surge-icons@main/icons/poke/%E4%BC%A6%E7%90%B4%E7%8C%AB.png"
+    },
+    {
+      "rank": 22,
+      "id": "decidueye",
+      "name": "狙射树枭",
+      "dex": 724,
+      "file": "狙射树枭.png",
+      "path": "icons/poke/狙射树枭.png",
+      "raw_url": "https://raw.githubusercontent.com/your-github-username/poke-surge-icons/main/icons/poke/%E7%8B%99%E5%B0%84%E6%A0%91%E6%9E%AD.png",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/your-github-username/poke-surge-icons@main/icons/poke/%E7%8B%99%E5%B0%84%E6%A0%91%E6%9E%AD.png"
+    },
+    {
+      "rank": 23,
+      "id": "zoroark",
+      "name": "索罗亚克",
+      "dex": 571,
+      "file": "索罗亚克.png",
+      "path": "icons/poke/索罗亚克.png",
+      "raw_url": "https://raw.githubusercontent.com/your-github-username/poke-surge-icons/main/icons/poke/%E7%B4%A2%E7%BD%97%E4%BA%9A%E5%85%8B.png",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/your-github-username/poke-surge-icons@main/icons/poke/%E7%B4%A2%E7%BD%97%E4%BA%9A%E5%85%8B.png"
+    },
+    {
+      "rank": 24,
+      "id": "lycanroc",
+      "name": "鬃岩狼人",
+      "dex": 745,
+      "file": "鬃岩狼人.png",
+      "path": "icons/poke/鬃岩狼人.png",
+      "raw_url": "https://raw.githubusercontent.com/your-github-username/poke-surge-icons/main/icons/poke/%E9%AC%83%E5%B2%A9%E7%8B%BC%E4%BA%BA.png",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/your-github-username/poke-surge-icons@main/icons/poke/%E9%AC%83%E5%B2%A9%E7%8B%BC%E4%BA%BA.png"
+    },
+    {
+      "rank": 25,
+      "id": "corviknight",
+      "name": "钢铠鸦",
+      "dex": 823,
+      "file": "钢铠鸦.png",
+      "path": "icons/poke/钢铠鸦.png",
+      "raw_url": "https://raw.githubusercontent.com/your-github-username/poke-surge-icons/main/icons/poke/%E9%92%A2%E9%93%A0%E9%B8%A6.png",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/your-github-username/poke-surge-icons@main/icons/poke/%E9%92%A2%E9%93%A0%E9%B8%A6.png"
+    },
+    {
+      "rank": 26,
+      "id": "flygon",
+      "name": "沙漠蜻蜓",
+      "dex": 330,
+      "file": "沙漠蜻蜓.png",
+      "path": "icons/poke/沙漠蜻蜓.png",
+      "raw_url": "https://raw.githubusercontent.com/your-github-username/poke-surge-icons/main/icons/poke/%E6%B2%99%E6%BC%A0%E8%9C%BB%E8%9C%93.png",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/your-github-username/poke-surge-icons@main/icons/poke/%E6%B2%99%E6%BC%A0%E8%9C%BB%E8%9C%93.png"
+    },
+    {
+      "rank": 27,
+      "id": "hydreigon",
+      "name": "三首恶龙",
+      "dex": 635,
+      "file": "三首恶龙.png",
+      "path": "icons/poke/三首恶龙.png",
+      "raw_url": "https://raw.githubusercontent.com/your-github-username/poke-surge-icons/main/icons/poke/%E4%B8%89%E9%A6%96%E6%81%B6%E9%BE%99.png",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/your-github-username/poke-surge-icons@main/icons/poke/%E4%B8%89%E9%A6%96%E6%81%B6%E9%BE%99.png"
+    },
+    {
+      "rank": 28,
+      "id": "sceptile",
+      "name": "蜥蜴王",
+      "dex": 254,
+      "file": "蜥蜴王.png",
+      "path": "icons/poke/蜥蜴王.png",
+      "raw_url": "https://raw.githubusercontent.com/your-github-username/poke-surge-icons/main/icons/poke/%E8%9C%A5%E8%9C%B4%E7%8E%8B.png",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/your-github-username/poke-surge-icons@main/icons/poke/%E8%9C%A5%E8%9C%B4%E7%8E%8B.png"
+    },
+    {
+      "rank": 29,
+      "id": "blaziken",
+      "name": "火焰鸡",
+      "dex": 257,
+      "file": "火焰鸡.png",
+      "path": "icons/poke/火焰鸡.png",
+      "raw_url": "https://raw.githubusercontent.com/your-github-username/poke-surge-icons/main/icons/poke/%E7%81%AB%E7%84%B0%E9%B8%A1.png",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/your-github-username/poke-surge-icons@main/icons/poke/%E7%81%AB%E7%84%B0%E9%B8%A1.png"
+    },
+    {
+      "rank": 30,
+      "id": "snom",
+      "name": "雪吞虫",
+      "dex": 872,
+      "file": "雪吞虫.png",
+      "path": "icons/poke/雪吞虫.png",
+      "raw_url": "https://raw.githubusercontent.com/your-github-username/poke-surge-icons/main/icons/poke/%E9%9B%AA%E5%90%9E%E8%99%AB.png",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/your-github-username/poke-surge-icons@main/icons/poke/%E9%9B%AA%E5%90%9E%E8%99%AB.png"
+    },
+    {
+      "rank": 31,
+      "id": "squirtle",
+      "name": "杰尼龟",
+      "dex": 7,
+      "file": "杰尼龟.png",
+      "path": "icons/poke/杰尼龟.png",
+      "raw_url": "https://raw.githubusercontent.com/your-github-username/poke-surge-icons/main/icons/poke/%E6%9D%B0%E5%B0%BC%E9%BE%9F.png",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/your-github-username/poke-surge-icons@main/icons/poke/%E6%9D%B0%E5%B0%BC%E9%BE%9F.png"
+    },
+    {
+      "rank": 32,
+      "id": "charmander",
+      "name": "小火龙",
+      "dex": 4,
+      "file": "小火龙.png",
+      "path": "icons/poke/小火龙.png",
+      "raw_url": "https://raw.githubusercontent.com/your-github-username/poke-surge-icons/main/icons/poke/%E5%B0%8F%E7%81%AB%E9%BE%99.png",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/your-github-username/poke-surge-icons@main/icons/poke/%E5%B0%8F%E7%81%AB%E9%BE%99.png"
+    },
+    {
+      "rank": 33,
+      "id": "snorlax",
+      "name": "卡比兽",
+      "dex": 143,
+      "file": "卡比兽.png",
+      "path": "icons/poke/卡比兽.png",
+      "raw_url": "https://raw.githubusercontent.com/your-github-username/poke-surge-icons/main/icons/poke/%E5%8D%A1%E6%AF%94%E5%85%BD.png",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/your-github-username/poke-surge-icons@main/icons/poke/%E5%8D%A1%E6%AF%94%E5%85%BD.png"
+    },
+    {
+      "rank": 34,
+      "id": "dragonite",
+      "name": "快龙",
+      "dex": 149,
+      "file": "快龙.png",
+      "path": "icons/poke/快龙.png",
+      "raw_url": "https://raw.githubusercontent.com/your-github-username/poke-surge-icons/main/icons/poke/%E5%BF%AB%E9%BE%99.png",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/your-github-username/poke-surge-icons@main/icons/poke/%E5%BF%AB%E9%BE%99.png"
+    },
+    {
+      "rank": 35,
+      "id": "mewtwo",
+      "name": "超梦",
+      "dex": 150,
+      "file": "超梦.png",
+      "path": "icons/poke/超梦.png",
+      "raw_url": "https://raw.githubusercontent.com/your-github-username/poke-surge-icons/main/icons/poke/%E8%B6%85%E6%A2%A6.png",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/your-github-username/poke-surge-icons@main/icons/poke/%E8%B6%85%E6%A2%A6.png"
+    },
+    {
+      "rank": 36,
+      "id": "mew",
+      "name": "梦幻",
+      "dex": 151,
+      "file": "梦幻.png",
+      "path": "icons/poke/梦幻.png",
+      "raw_url": "https://raw.githubusercontent.com/your-github-username/poke-surge-icons/main/icons/poke/%E6%A2%A6%E5%B9%BB.png",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/your-github-username/poke-surge-icons@main/icons/poke/%E6%A2%A6%E5%B9%BB.png"
+    },
+    {
+      "rank": 37,
+      "id": "blastoise",
+      "name": "水箭龟",
+      "dex": 9,
+      "file": "水箭龟.png",
+      "path": "icons/poke/水箭龟.png",
+      "raw_url": "https://raw.githubusercontent.com/your-github-username/poke-surge-icons/main/icons/poke/%E6%B0%B4%E7%AE%AD%E9%BE%9F.png",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/your-github-username/poke-surge-icons@main/icons/poke/%E6%B0%B4%E7%AE%AD%E9%BE%9F.png"
+    },
+    {
+      "rank": 38,
+      "id": "vaporeon",
+      "name": "水伊布",
+      "dex": 134,
+      "file": "水伊布.png",
+      "path": "icons/poke/水伊布.png",
+      "raw_url": "https://raw.githubusercontent.com/your-github-username/poke-surge-icons/main/icons/poke/%E6%B0%B4%E4%BC%8A%E5%B8%83.png",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/your-github-username/poke-surge-icons@main/icons/poke/%E6%B0%B4%E4%BC%8A%E5%B8%83.png"
+    },
+    {
+      "rank": 39,
+      "id": "jolteon",
+      "name": "雷伊布",
+      "dex": 135,
+      "file": "雷伊布.png",
+      "path": "icons/poke/雷伊布.png",
+      "raw_url": "https://raw.githubusercontent.com/your-github-username/poke-surge-icons/main/icons/poke/%E9%9B%B7%E4%BC%8A%E5%B8%83.png",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/your-github-username/poke-surge-icons@main/icons/poke/%E9%9B%B7%E4%BC%8A%E5%B8%83.png"
+    },
+    {
+      "rank": 40,
+      "id": "flareon",
+      "name": "火伊布",
+      "dex": 136,
+      "file": "火伊布.png",
+      "path": "icons/poke/火伊布.png",
+      "raw_url": "https://raw.githubusercontent.com/your-github-username/poke-surge-icons/main/icons/poke/%E7%81%AB%E4%BC%8A%E5%B8%83.png",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/your-github-username/poke-surge-icons@main/icons/poke/%E7%81%AB%E4%BC%8A%E5%B8%83.png"
+    },
+    {
+      "rank": 41,
+      "id": "espeon",
+      "name": "太阳伊布",
+      "dex": 196,
+      "file": "太阳伊布.png",
+      "path": "icons/poke/太阳伊布.png",
+      "raw_url": "https://raw.githubusercontent.com/your-github-username/poke-surge-icons/main/icons/poke/%E5%A4%AA%E9%98%B3%E4%BC%8A%E5%B8%83.png",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/your-github-username/poke-surge-icons@main/icons/poke/%E5%A4%AA%E9%98%B3%E4%BC%8A%E5%B8%83.png"
+    },
+    {
+      "rank": 42,
+      "id": "glaceon",
+      "name": "冰伊布",
+      "dex": 471,
+      "file": "冰伊布.png",
+      "path": "icons/poke/冰伊布.png",
+      "raw_url": "https://raw.githubusercontent.com/your-github-username/poke-surge-icons/main/icons/poke/%E5%86%B0%E4%BC%8A%E5%B8%83.png",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/your-github-username/poke-surge-icons@main/icons/poke/%E5%86%B0%E4%BC%8A%E5%B8%83.png"
+    },
+    {
+      "rank": 43,
+      "id": "leafeon",
+      "name": "叶伊布",
+      "dex": 470,
+      "file": "叶伊布.png",
+      "path": "icons/poke/叶伊布.png",
+      "raw_url": "https://raw.githubusercontent.com/your-github-username/poke-surge-icons/main/icons/poke/%E5%8F%B6%E4%BC%8A%E5%B8%83.png",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/your-github-username/poke-surge-icons@main/icons/poke/%E5%8F%B6%E4%BC%8A%E5%B8%83.png"
+    },
+    {
+      "rank": 44,
+      "id": "tinkaton",
+      "name": "巨锻匠",
+      "dex": 959,
+      "file": "巨锻匠.png",
+      "path": "icons/poke/巨锻匠.png",
+      "raw_url": "https://raw.githubusercontent.com/your-github-username/poke-surge-icons/main/icons/poke/%E5%B7%A8%E9%94%BB%E5%8C%A0.png",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/your-github-username/poke-surge-icons@main/icons/poke/%E5%B7%A8%E9%94%BB%E5%8C%A0.png"
+    },
+    {
+      "rank": 45,
+      "id": "meowscarada",
+      "name": "魔幻假面喵",
+      "dex": 908,
+      "file": "魔幻假面喵.png",
+      "path": "icons/poke/魔幻假面喵.png",
+      "raw_url": "https://raw.githubusercontent.com/your-github-username/poke-surge-icons/main/icons/poke/%E9%AD%94%E5%B9%BB%E5%81%87%E9%9D%A2%E5%96%B5.png",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/your-github-username/poke-surge-icons@main/icons/poke/%E9%AD%94%E5%B9%BB%E5%81%87%E9%9D%A2%E5%96%B5.png"
+    },
+    {
+      "rank": 46,
+      "id": "koraidon",
+      "name": "故勒顿",
+      "dex": 1007,
+      "file": "故勒顿.png",
+      "path": "icons/poke/故勒顿.png",
+      "raw_url": "https://raw.githubusercontent.com/your-github-username/poke-surge-icons/main/icons/poke/%E6%95%85%E5%8B%92%E9%A1%BF.png",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/your-github-username/poke-surge-icons@main/icons/poke/%E6%95%85%E5%8B%92%E9%A1%BF.png"
+    },
+    {
+      "rank": 47,
+      "id": "miraidon",
+      "name": "密勒顿",
+      "dex": 1008,
+      "file": "密勒顿.png",
+      "path": "icons/poke/密勒顿.png",
+      "raw_url": "https://raw.githubusercontent.com/your-github-username/poke-surge-icons/main/icons/poke/%E5%AF%86%E5%8B%92%E9%A1%BF.png",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/your-github-username/poke-surge-icons@main/icons/poke/%E5%AF%86%E5%8B%92%E9%A1%BF.png"
+    },
+    {
+      "rank": 48,
+      "id": "cinderace",
+      "name": "闪焰王牌",
+      "dex": 815,
+      "file": "闪焰王牌.png",
+      "path": "icons/poke/闪焰王牌.png",
+      "raw_url": "https://raw.githubusercontent.com/your-github-username/poke-surge-icons/main/icons/poke/%E9%97%AA%E7%84%B0%E7%8E%8B%E7%89%8C.png",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/your-github-username/poke-surge-icons@main/icons/poke/%E9%97%AA%E7%84%B0%E7%8E%8B%E7%89%8C.png"
+    },
+    {
+      "rank": 49,
+      "id": "incineroar",
+      "name": "炽焰咆哮虎",
+      "dex": 727,
+      "file": "炽焰咆哮虎.png",
+      "path": "icons/poke/炽焰咆哮虎.png",
+      "raw_url": "https://raw.githubusercontent.com/your-github-username/poke-surge-icons/main/icons/poke/%E7%82%BD%E7%84%B0%E5%92%86%E5%93%AE%E8%99%8E.png",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/your-github-username/poke-surge-icons@main/icons/poke/%E7%82%BD%E7%84%B0%E5%92%86%E5%93%AE%E8%99%8E.png"
+    },
+    {
+      "rank": 50,
+      "id": "infernape",
+      "name": "烈焰猴",
+      "dex": 392,
+      "file": "烈焰猴.png",
+      "path": "icons/poke/烈焰猴.png",
+      "raw_url": "https://raw.githubusercontent.com/your-github-username/poke-surge-icons/main/icons/poke/%E7%83%88%E7%84%B0%E7%8C%B4.png",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/your-github-username/poke-surge-icons@main/icons/poke/%E7%83%88%E7%84%B0%E7%8C%B4.png"
+    }
+  ]
+}

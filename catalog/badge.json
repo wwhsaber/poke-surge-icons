@@ -1,0 +1,173 @@
+{
+  "total": 14,
+  "items": [
+    {
+      "id": "adblock",
+      "file": "adblock.png",
+      "style": "badge",
+      "name": "广告拦截",
+      "pokemon": "Mr. Mime (魔墙人偶)",
+      "category": "security",
+      "description": "广告与恶意追踪屏障",
+      "path": "icons/badge/adblock.png",
+      "raw_url": "https://raw.githubusercontent.com/wwhsaber/poke-surge-icons/main/icons/badge/adblock.png",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/wwhsaber/poke-surge-icons@main/icons/badge/adblock.png"
+    },
+    {
+      "id": "ai",
+      "file": "ai.png",
+      "style": "badge",
+      "name": "AI 服务",
+      "pokemon": "Mewtwo (超梦)",
+      "category": "service",
+      "description": "ChatGPT, Claude 等 AI 节点",
+      "path": "icons/badge/ai.png",
+      "raw_url": "https://raw.githubusercontent.com/wwhsaber/poke-surge-icons/main/icons/badge/ai.png",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/wwhsaber/poke-surge-icons@main/icons/badge/ai.png"
+    },
+    {
+      "id": "auto",
+      "file": "auto.png",
+      "style": "badge",
+      "name": "自动选择",
+      "pokemon": "Rotom (洛托姆)",
+      "category": "core",
+      "description": "自动测速与最优节点选择",
+      "path": "icons/badge/auto.png",
+      "raw_url": "https://raw.githubusercontent.com/wwhsaber/poke-surge-icons/main/icons/badge/auto.png",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/wwhsaber/poke-surge-icons@main/icons/badge/auto.png"
+    },
+    {
+      "id": "direct",
+      "file": "direct.png",
+      "style": "badge",
+      "name": "直接连接",
+      "pokemon": "Pikachu (皮卡丘)",
+      "category": "core",
+      "description": "直连/局域网 bypass 规则",
+      "path": "icons/badge/direct.png",
+      "raw_url": "https://raw.githubusercontent.com/wwhsaber/poke-surge-icons/main/icons/badge/direct.png",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/wwhsaber/poke-surge-icons@main/icons/badge/direct.png"
+    },
+    {
+      "id": "download",
+      "file": "download.png",
+      "style": "badge",
+      "name": "Download",
+      "pokemon": "Custom Pokémon",
+      "category": "custom",
+      "description": "自定义语义节点",
+      "path": "icons/badge/download.png",
+      "raw_url": "https://raw.githubusercontent.com/wwhsaber/poke-surge-icons/main/icons/badge/download.png",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/wwhsaber/poke-surge-icons@main/icons/badge/download.png"
+    },
+    {
+      "id": "final",
+      "file": "final.png",
+      "style": "badge",
+      "name": "最终规则",
+      "pokemon": "Master Ball (大师球)",
+      "category": "core",
+      "description": "MATCH / FINAL 漏网之鱼兜底",
+      "path": "icons/badge/final.png",
+      "raw_url": "https://raw.githubusercontent.com/wwhsaber/poke-surge-icons/main/icons/badge/final.png",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/wwhsaber/poke-surge-icons@main/icons/badge/final.png"
+    },
+    {
+      "id": "game",
+      "file": "game.png",
+      "style": "badge",
+      "name": "游戏节点",
+      "pokemon": "Lucario (路卡利欧)",
+      "category": "game",
+      "description": "Steam, Switch, PSN 加速",
+      "path": "icons/badge/game.png",
+      "raw_url": "https://raw.githubusercontent.com/wwhsaber/poke-surge-icons/main/icons/badge/game.png",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/wwhsaber/poke-surge-icons@main/icons/badge/game.png"
+    },
+    {
+      "id": "global",
+      "file": "global.png",
+      "style": "badge",
+      "name": "全局代理",
+      "pokemon": "Arceus (阿尔宙斯)",
+      "category": "core",
+      "description": "接管全部流量或全局规则",
+      "path": "icons/badge/global.png",
+      "raw_url": "https://raw.githubusercontent.com/wwhsaber/poke-surge-icons/main/icons/badge/global.png",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/wwhsaber/poke-surge-icons@main/icons/badge/global.png"
+    },
+    {
+      "id": "manual",
+      "file": "manual.png",
+      "style": "badge",
+      "name": "手动选择",
+      "pokemon": "Eevee (伊布)",
+      "category": "core",
+      "description": "手动切换多种备份节点",
+      "path": "icons/badge/manual.png",
+      "raw_url": "https://raw.githubusercontent.com/wwhsaber/poke-surge-icons/main/icons/badge/manual.png",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/wwhsaber/poke-surge-icons@main/icons/badge/manual.png"
+    },
+    {
+      "id": "proxy",
+      "file": "proxy.png",
+      "style": "badge",
+      "name": "代理入口",
+      "pokemon": "Hoopa (胡帕)",
+      "category": "core",
+      "description": "默认代理与主节点选择",
+      "path": "icons/badge/proxy.png",
+      "raw_url": "https://raw.githubusercontent.com/wwhsaber/poke-surge-icons/main/icons/badge/proxy.png",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/wwhsaber/poke-surge-icons@main/icons/badge/proxy.png"
+    },
+    {
+      "id": "reject",
+      "file": "reject.png",
+      "style": "badge",
+      "name": "拒绝连接",
+      "pokemon": "Snorlax (卡比兽)",
+      "category": "security",
+      "description": "规则拦截与丢弃数据包",
+      "path": "icons/badge/reject.png",
+      "raw_url": "https://raw.githubusercontent.com/wwhsaber/poke-surge-icons/main/icons/badge/reject.png",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/wwhsaber/poke-surge-icons@main/icons/badge/reject.png"
+    },
+    {
+      "id": "speedtest",
+      "file": "speedtest.png",
+      "style": "badge",
+      "name": "延迟测试",
+      "pokemon": "Rapidash (烈焰马)",
+      "category": "tool",
+      "description": "低延迟与极速测试组",
+      "path": "icons/badge/speedtest.png",
+      "raw_url": "https://raw.githubusercontent.com/wwhsaber/poke-surge-icons/main/icons/badge/speedtest.png",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/wwhsaber/poke-surge-icons@main/icons/badge/speedtest.png"
+    },
+    {
+      "id": "streaming",
+      "file": "streaming.png",
+      "style": "badge",
+      "name": "流媒体",
+      "pokemon": "Jigglypuff (胖丁)",
+      "category": "media",
+      "description": "YouTube, Netflix, Disney+ 等",
+      "path": "icons/badge/streaming.png",
+      "raw_url": "https://raw.githubusercontent.com/wwhsaber/poke-surge-icons/main/icons/badge/streaming.png",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/wwhsaber/poke-surge-icons@main/icons/badge/streaming.png"
+    },
+    {
+      "id": "upload",
+      "file": "upload.png",
+      "style": "badge",
+      "name": "Upload",
+      "pokemon": "Custom Pokémon",
+      "category": "custom",
+      "description": "自定义语义节点",
+      "path": "icons/badge/upload.png",
+      "raw_url": "https://raw.githubusercontent.com/wwhsaber/poke-surge-icons/main/icons/badge/upload.png",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/wwhsaber/poke-surge-icons@main/icons/badge/upload.png"
+    }
+  ]
+}

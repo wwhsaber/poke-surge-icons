@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>poke-surge-icons | 宝可梦 Surge 语义图标库预览与配置生成器</title>
+  <style>
+    :root {
+      --bg-dark: #12141a;
+      --card-dark: #1a1d26;
+      --border-dark: #2a2e3d;
+      --text-dark: #f0f3f8;
+      --text-muted: #8c96a8;
+      --accent: #ffd100;
+      --accent-glow: rgba(255, 209, 0, 0.25);
+      --primary: #6366f1;
+      --primary-hover: #4f46e5;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    body {
+      background-color: var(--bg-dark);
+      color: var(--text-dark);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      background: linear-gradient(135deg, #1e2230 0%, #12141a 100%);
+      border-bottom: 1px solid var(--border-dark);
+      padding: 2.5rem 1.5rem;
+      text-align: center;
+    }
+
+    .header-content {
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .badge-tag {
+      display: inline-block;
+      background: rgba(255, 209, 0, 0.15);
+      color: var(--accent);
+      border: 1px solid rgba(255, 209, 0, 0.3);
+      padding: 0.25rem 0.75rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 1rem;
+    }
+
+    h1 {
+      font-size: 2.25rem;
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      margin-bottom: 0.5rem;
+    }
+
+    p.subtitle {
+      color: var(--text-muted);
+      font-size: 1.05rem;
+      max-width: 600px;
+      margin: 0 auto 1.5rem;
+    }
+
+    .toolbar {
+      max-width: 1100px;
+      margin: 1.5rem auto 0;
+      padding: 0 1.5rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .control-group {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: var(--card-dark);
+      border: 1px solid var(--border-dark);
+      padding: 0.4rem 0.8rem;
+      border-radius: 10px;
+    }
+
+    label {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    select, input {
+      background: transparent;
+      border: none;
+      color: var(--text-dark);
+      font-size: 0.9rem;
+      outline: none;
+      cursor: pointer;
+    }
+
+    select option {
+      background: var(--card-dark);
+      color: var(--text-dark);
+    }
+
+    .btn {
+      background: var(--primary);
+      color: white;
+      border: none;
+      padding: 0.5rem 1rem;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.85rem;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .btn:hover {
+      background: var(--primary-hover);
+      transform: translateY(-1px);
+    }
+
+    main {
+      max-width: 1100px;
+      margin: 2rem auto;
+      padding: 0 1.5rem;
+      flex: 1;
+      width: 100%;
+    }
+
+    .grid-section {
+      margin-bottom: 3rem;
+    }
+
+    .section-title {
+      font-size: 1.25rem;
+      font-weight: 700;
+      margin-bottom: 1.25rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .icons-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 1.25rem;
+    }
+
+    .icon-card {
+      background: var(--card-dark);
+      border: 1px solid var(--border-dark);
+      border-radius: 14px;
+      padding: 1.25rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+      position: relative;
+      cursor: pointer;
+    }
+
+    .icon-card:hover {
+      border-color: var(--accent);
+      box-shadow: 0 8px 24px var(--accent-glow);
+      transform: translateY(-3px);
+    }
+
+    .preview-box {
+      width: 80px;
+      height: 80px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 1rem;
+      transition: background 0.3s ease;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px dashed rgba(255, 255, 255, 0.1);
+    }
+
+    .preview-box.light-preview {
+      background: #ffffff;
+      border-color: #e2e8f0;
+    }
+
+    .preview-box img {
+      width: 54px;
+      height: 54px;
+      object-fit: contain;
+    }
+
+    .icon-name {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--text-dark);
+      margin-bottom: 0.25rem;
+    }
+
+    .icon-semantic {
+      font-size: 0.8rem;
+      color: var(--accent);
+      font-family: monospace;
+      margin-bottom: 0.5rem;
+    }
+
+    .icon-pokemon {
+      font-size: 0.825rem;
+      color: var(--text-muted);
+    }
+
+    .copy-hint {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      font-size: 0.7rem;
+      background: rgba(255, 255, 255, 0.1);
+      color: var(--text-muted);
+      padding: 2px 6px;
+      border-radius: 4px;
+      opacity: 0;
+      transition: opacity 0.2s ease;
+    }
+
+    .icon-card:hover .copy-hint {
+      opacity: 1;
+    }
+
+    .surge-config-panel {
+      background: #181b24;
+      border: 1px solid var(--border-dark);
+      border-radius: 14px;
+      padding: 1.5rem;
+      margin-top: 2rem;
+    }
+
+    .config-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 1rem;
+    }
+
+    pre {
+      background: #0d0f14;
+      padding: 1rem;
+      border-radius: 8px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.85rem;
+      color: #7dd3fc;
+      overflow-x: auto;
+      line-height: 1.6;
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 2rem;
+      right: 2rem;
+      background: #10b981;
+      color: white;
+      padding: 0.75rem 1.25rem;
+      border-radius: 10px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+      transform: translateY(100px);
+      opacity: 0;
+      transition: all 0.3s ease;
+      z-index: 1000;
+    }
+
+    .toast.show {
+      transform: translateY(0);
+      opacity: 1;
+    }
+
+    footer {
+      border-top: 1px solid var(--border-dark);
+      padding: 2rem 1.5rem;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      margin-top: 3rem;
+    }
+
+    footer a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="header-content">
+      <span class="badge-tag">⚡ Surge 专属 108×108 RGBA PNG</span>
+      <h1>poke-surge-icons</h1>
+      <p class="subtitle">宝可梦主题 Surge 语义化策略组图标库 · 点击任何图标卡片一键复制 Surge icon-url</p>
+    </div>
+  </header>
+
+  <div class="toolbar">
+    <div style="display: flex; gap: 0.75rem; flex-wrap: wrap;">
+      <div class="control-group">
+        <label for="style-select">视觉风格:</label>
+        <select id="style-select" onchange="renderGrid()">
+          <option value="color">Color (透明底插画版)</option>
+          <option value="badge">Badge (属性渐变徽章版)</option>
+          <option value="popular">Popular 50 (全世代全球 Top 50 人气榜)</option>
+          <option value="dex">Dex (全套 151 全国图鉴编号版)</option>
+        </select>
+      </div>
+
+      <div class="control-group">
+        <label for="bg-select">预览底色:</label>
+        <select id="bg-select" onchange="togglePreviewBg()">
+          <option value="dark">Surge 深色模式 (Dark)</option>
+          <option value="light">Surge 浅色模式 (Light)</option>
+        </select>
+      </div>
+
+      <div class="control-group">
+        <label for="cdn-select">CDN 源:</label>
+        <select id="cdn-select" onchange="renderGrid()">
+          <option value="raw">GitHub Raw (原始节点)</option>
+          <option value="jsdelivr">jsDelivr (全球 CDN 加速)</option>
+        </select>
+      </div>
+    </div>
+
+    <button class="btn" onclick="copyAllConfig()">一键复制示例 [Proxy Group] 配置</button>
+  </div>
+
+  <main>
+    <section class="grid-section">
+      <h2 class="section-title">⚡ 语义图标总览 (v0.1 核心套件)</h2>
+      <div class="icons-grid" id="icons-container"></div>
+    </section>
+
+    <section class="surge-config-panel">
+      <div class="config-header">
+        <h3 style="font-size: 1.1rem; color: var(--text-dark);">📄 Surge 策略组引用示例 (可直接写入 .conf)</h3>
+        <button class="btn" style="background: rgba(255,255,255,0.1);" onclick="copyAllConfig()">复制全部</button>
+      </div>
+      <pre id="config-code-block"></pre>
+    </section>
+  </main>
+
+  <div class="toast" id="toast">✅ 已复制 icon-url 配置参数到剪贴板！</div>
+
+  <footer>
+    <p>poke-surge-icons 为非商业粉丝项目 · 宝可梦商标归 任天堂 / GAME FREAK 所有</p>
+    <p style="margin-top: 0.5rem;"><a href="../README.md">查看项目文档</a> · <a href="../DISCLAIMER.md">免责声明</a></p>
+  </footer>
+
+  <script>
+    const GITHUB_USER = "username";
+    const REPO = "poke-surge-icons";
+    const BRANCH = "main";
+
+    const ICONS_DATA = [
+      { id: "global.png", name: "全局代理", pokemon: "Arceus (阿尔宙斯)", category: "核心策略" },
+      { id: "proxy.png", name: "代理入口", pokemon: "Hoopa (胡帕)", category: "核心策略" },
+      { id: "direct.png", name: "直接连接", pokemon: "Pikachu (皮卡丘)", category: "核心策略" },
+      { id: "auto.png", name: "自动选择", pokemon: "Rotom (洛托姆)", category: "核心策略" },
+      { id: "manual.png", name: "手动选择", pokemon: "Eevee (伊布)", category: "核心策略" },
+      { id: "speedtest.png", name: "延迟测试", pokemon: "Rapidash (烈焰马)", category: "工具" },
+      { id: "reject.png", name: "拒绝连接", pokemon: "Snorlax (卡比兽)", category: "安全拦截" },
+      { id: "adblock.png", name: "广告拦截", pokemon: "Mr. Mime (魔墙人偶)", category: "安全拦截" },
+      { id: "ai.png", name: "AI 服务", pokemon: "Mewtwo (超梦)", category: "服务" },
+      { id: "streaming.png", name: "流媒体", pokemon: "Jigglypuff (胖丁)", category: "媒体" },
+      { id: "game.png", name: "游戏节点", pokemon: "Lucario (路卡利欧)", category: "游戏" },
+      { id: "final.png", name: "最终规则", pokemon: "Master Ball (大师球)", category: "核心策略" }
+    ];
+
+    function getIconUrl(filename, style, cdnType) {
+      const relPath = `icons/${style}/${filename}`;
+      if (cdnType === 'jsdelivr') {
+        return `https://cdn.jsdelivr.net/gh/${GITHUB_USER}/${REPO}@${BRANCH}/${relPath}`;
+      }
+      return `https://raw.githubusercontent.com/${GITHUB_USER}/${REPO}/${BRANCH}/${relPath}`;
+    }
+
+    function renderGrid() {
+      const container = document.getElementById('icons-container');
+      const style = document.getElementById('style-select').value;
+      const cdnType = document.getElementById('cdn-select').value;
+      const bgType = document.getElementById('bg-select').value;
+
+      container.innerHTML = '';
+      let snippet = `[Proxy Group]\n`;
+
+      ICONS_DATA.forEach(item => {
+        // Local relative path for preview, remote CDN URL for copy
+        const localPath = `../icons/${style}/${item.id}`;
+        const remoteUrl = getIconUrl(item.id, style, cdnType);
+
+        snippet += `⚡️ ${item.name} = select, 节点1, 节点2, icon-url=${remoteUrl}\n`;
+
+        const card = document.createElement('div');
+        card.className = 'icon-card';
+        card.onclick = () => copyText(`icon-url=${remoteUrl}`);
+
+        card.innerHTML = `
+          <div class="copy-hint">点击复制</div>
+          <div class="preview-box ${bgType === 'light' ? 'light-preview' : ''}">
+            <img src="${localPath}" alt="${item.name}">
+          </div>
+          <div class="icon-name">${item.name}</div>
+          <div class="icon-semantic">${item.id}</div>
+          <div class="icon-pokemon">${item.pokemon}</div>
+        `;
+        container.appendChild(card);
+      });
+
+      document.getElementById('config-code-block').textContent = snippet;
+    }
+
+    function togglePreviewBg() {
+      renderGrid();
+    }
+
+    function copyText(text) {
+      navigator.clipboard.writeText(text).then(() => {
+        showToast("✅ 已成功复制 Surge 配置参数到剪贴板！");
+      });
+    }
+
+    function copyAllConfig() {
+      const code = document.getElementById('config-code-block').textContent;
+      navigator.clipboard.writeText(code).then(() => {
+        showToast("✅ 已成功复制完整 [Proxy Group] 示例段到剪贴板！");
+      });
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      toast.textContent = msg;
+      toast.classList.add('show');
+      setTimeout(() => toast.classList.remove('show'), 2500);
+    }
+
+    window.onload = renderGrid;
+  </script>
+</body>
+</html>
